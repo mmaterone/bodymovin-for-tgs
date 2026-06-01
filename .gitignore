@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+.debug
+*.log
+*.tmp
+*.bak
+*.bkp
+
+node_modules/
+static/**/*.map
+*.map
+
+META-INF/signatures.xml
